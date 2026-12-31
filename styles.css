@@ -1,0 +1,101 @@
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Exo 2", sans-serif;
+}
+
+body {
+    background-color:rgba(176, 220, 241, 0.925);
+}
+
+p {
+    font-family: "Source Sans 3", sans-serif; 
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 130%;
+}
+
+li p {
+    margin: 0px;
+}
+
+h1 {
+    margin: 0px;
+} 
+
+h2 {
+    margin-bottom: 20px;
+}
+
+.header {
+    margin: 0px 20px;
+    padding: 20px 20px 0px;
+    width: auto;
+}
+
+.section {
+    margin: 20px 20px;
+    padding: 10px 20px 20px;
+    width: auto;
+    display: block;
+    background-color:mintcream;
+    border-radius: 20px;
+}
+
+.colors {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.color-container {
+    color: #1f1f1f;   
+    width: 32%;
+    min-height: 100px;
+    height: 180px;
+    margin: 0px 0px 20px 0px;
+}
+
+.color-container h3 {
+    padding: 0px 20px;
+    margin: 10px 0px 5px;
+}
+
+.color-container p {
+    padding: 0px 20px;
+    margin: 5px 0px;
+}
+
+.fonts {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding-bottom: 20px;
+}
+
+.font-container {
+    width: 49%;
+    margin: 0px;
+}
+
+.font-exo {
+    font-family: "Exo 2", sans-serif;
+    padding: 0px;
+    margin: 0px 0px;
+}
+
+.font-exo h3 {
+    text-decoration: underline;
+}
+
+.font-source {
+    font-family: "Source Sans 3", sans-serif; 
+    padding: 0px;
+    margin: 0px 0px;
+}
+
+.font-source h3 {
+    text-decoration: underline;
+}
